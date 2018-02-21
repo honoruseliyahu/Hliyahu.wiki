@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0060012781"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/5133CEomASL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Anthony Bourdain</p><p>Pages : 288 pages</p><p>Publisher : Harper Perennial 2002-11-05</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0060012781"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">From the star of No Reservations, Anthony Bourdain s New York Times-bestselling chronicle of travelling the world in search the globe s greatest cuilnary adventuresThe only thing "gonzo gastronome" and internationally bestselling author Anthony Bourdain loves as much as cooking is traveling. Inspired by the question, "What would be the perfect meal?," Tony sets out on a quest for his culinary holy grail, and in the process turns the notion of "perfection" inside out. From California to Cambodia, A Cooks Tour chronicles the unpredictable adventures of America s boldest and bravest chef.Fans of Bourdain will find much to love in revisting this classic culinary and travel memoir.</blockquote>
+</blockquote>
