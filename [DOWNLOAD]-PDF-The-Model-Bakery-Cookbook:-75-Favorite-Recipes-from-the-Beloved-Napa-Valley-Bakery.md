@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1452113831"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51PzoYmhDWL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Karen Mitchell</p><p>Pages : 208 pages</p><p>Publisher : Chronicle Books 2013-09-17</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1452113831"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Featuring Oprah s 2016 Favorite Things English Muffins! This definitive baking guide is the much-anticipated cookbook from the Model Bakery, a mother-daughter–run baking destination with a huge local following that s been wowing the Wine Country for years. And this book of sensational artisan baked goods makes clear why there are lines out the door! Featuring 75 recipes and 60 photos, it s as luscious to look at as their most-requested breads, classic desserts, and fresh pastries—all arrayed here—are to eat. Pain au Levain, Sticky Buns, Peach Streusel Pie, Ginger Molasses Cookies, and many more glorious recipes make this a mouthwatering read and a reference gem for lovers of bread and pastry, cakes and cookies, and, of course, the Model Bakery!</blockquote>
+</blockquote>
