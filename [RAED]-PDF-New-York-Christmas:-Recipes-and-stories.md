@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1760634204"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51pTv7qzgeL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Lisa Nieschlag</p><p>Pages : 176 pages</p><p>Publisher : Murdoch Books 2017-10-24</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1760634204"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Take a getaway to New York City on a magical Christmas Eve, when colored lights decorate the buildings, Jingle Bells rings through the streets, and culinary delicacies tempt you on every corner.New York Christmas captures the dream of strolling down a snowy 5th Avenue, ice-skating around the iconic Christmas tree outside the Rockefeller Center, and capping it off by enjoying a delicious slice of pumpkin pie at an inviting cafe. This book features 50 recipes that contain that spirit, including Blueberry Brownies, Maple Glazed Ham, and an unforgettable cheesecake, as well as a host of lovely Christmas stories from the Big Apple to enjoy over apple cider.</blockquote>
+</blockquote>
