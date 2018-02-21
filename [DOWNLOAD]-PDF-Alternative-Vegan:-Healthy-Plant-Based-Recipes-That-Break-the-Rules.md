@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1624144675"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51SkRZFmu4L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Marie Reginato</p><p>Pages : 192 pages</p><p>Publisher : Page Street Publishing 2017-11-21</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1624144675"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Vibrant and Veggie-Rich Recipes for All Kinds of Vegans Flexible vegans, look no further. Marie Reginato makes plant-based cooking more exciting with over 75 healthy recipes with the option of adding in seafood or eggs. Marie’s recipes are inspired by her healthy-cooking journey and allow for experimentation so you can make each dish your own. Recipes include Cupboard Curry, Minty-Pistachio Falafels, Veggie Filled Miso To-Go, Basil-Stuffed Zucchini Rolls, and Caramelized Fennel and Dill Cakes. With delicious recipes?a majority of which are dairy, egg and gluten free? and the wiggle room to stick to a healthy lifestyle long term, Alternative Vegan is the carefully-crafted, modern approach to ditching the “one size fits all?? mentality.</blockquote>
+</blockquote>
