@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1590307046"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51IdI5Q3VtL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Edward Espe Brown</p><p>Pages : 192 pages</p><p>Publisher : Shambhala 2009-08-18</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1590307046"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The Tassajara Bread Book has been a favorite among renowned chefs and novice bakers alike for more than thirty years. With complete instructions on making yeasted breads and full of recipes for breads, pastries, muffins, and desserts, Edward Brown offers a unique view on making bread with care and enjoying the results. In this deluxe edition, the same gentle, clear instructions and wonderful recipes are presented in a new hardcover format, with an updated interior design and full-color photos of the breads.</blockquote>
+</blockquote>
